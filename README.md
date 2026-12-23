@@ -1,3 +1,5 @@
+> **Archived 2026-12-23.** This code now lives in Iris, at [packages/iris-pdf](https://github.com/EqualifyEverything/equalify-iris/tree/main/packages/iris-pdf). Open issues and pull requests there.
+
 # equalify-iris-pdf
 
 Use accessible HTML to tag and update a PDF.
